@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harish Ragavendran - Mobile Application Development e-Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+    <nav class="bg-indigo-900 text-white sticky top-0 z-50 shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <span class="font-bold text-lg tracking-wide text-indigo-200">HR // E-PORTFOLIO</span>
+                <div class="hidden md:flex space-x-6 text-sm font-medium">
+                    <a href="#profile" class="hover:text-indigo-300 transition">Profile</a>
+                    <a href="#labs" class="hover:text-indigo-300 transition">Labs</a>
+                    <a href="#projects" class="hover:text-indigo-300 transition">Projects</a>
+                    <a href="#reflection" class="hover:text-indigo-300 transition">Reflection</a>
+                    <a href="#skills" class="hover:text-indigo-300 transition">Skills & Stack</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header id="profile" class="bg-gradient-to-br from-indigo-900 via-indigo-800 to-slate-900 text-white py-20 px-4">
+        <div class="max-w-4xl mx-auto text-center">
+            <div class="w-24 h-24 bg-indigo-200 text-indigo-900 rounded-full flex items-center justify-center mx-auto mb-6 text-3xl font-bold shadow-lg">
+                HR
+            </div>
+            <h1 class="text-4xl md:text-5xl font-extrabold mb-2 tracking-tight">Harish Ragavendran A/L Murugesan</h1>
+            <p class="text-indigo-200 text-lg md:text-xl font-medium mb-8">Matric No: A221061<br>Programme : Bachelor of Software Engineering</p>
+            
+            <div class="bg-white/10 backdrop-blur-md rounded-2xl p-6 text-left max-w-2xl mx-auto border border-white/10 shadow-xl">
+                <h3 class="text-indigo-300 font-bold uppercase tracking-wider text-xs mb-2"><i class="fa-solid fa-graduation-cap mr-2"></i>Academic Details</h3>
+                <p class="text-sm text-slate-200 mb-4"><strong>Instructor:</strong> Mr. Nelson<br><strong>Programme:</strong> Computer Science (Mobile Application Development Suite)</p>
+                
+                <h3 class="text-indigo-300 font-bold uppercase tracking-wider text-xs mb-2"><i class="fa-solid fa-bullseye mr-2"></i>Learning Goals</h3>
+                <p class="text-sm text-slate-200 mb-4">To confidently architect production-grade Android subsystems using asynchronous processing pipelines (Kotlin Coroutines, StateFlow), offline databases (Room ORM), and stateful modern UIs via declarative Jetpack Compose.</p>
+                
+                <hr class="border-white/10 my-4">
+                
+                <div class="flex items-start space-x-3">
+                    <span class="bg-red-600 text-white text-xs font-bold px-2.5 py-1 rounded-md uppercase mt-0.5">SDG 1</span>
+                    <div>
+                        <h4 class="font-bold text-red-400 text-sm">No Poverty</h4>
+                        <p class="text-xs text-slate-300 italic">"Empowering economically vulnerable groups to optimize limited income through hardware-accelerated local subvention and budgeting tools."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 py-12 space-y-20">
+
+        <section id="labs" class="scroll-mt-20">
+            <div class="border-b border-slate-200 pb-5 mb-8">
+                <h2 class="text-3xl font-extrabold text-slate-900 tracking-tight">2. Lab Submissions</h2>
+                <p class="text-slate-500 text-sm mt-1">Core architectural progressive blocks leading to our production deployment builds.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden flex flex-col">
+                    <div class="bg-indigo-50 p-4 border-b border-slate-100 flex items-center justify-between">
+                        <span class="text-xs font-bold text-indigo-700 bg-indigo-100 px-2 py-1 rounded">LAB 1</span>
+                        <h3 class="font-bold text-slate-800 text-sm">UI Layouts & Components</h3>
+                    </div>
+                    <div class="relative group aspect-video bg-slate-900 overflow-hidden border-b border-slate-100">
+                        <img src="https://img.youtube.com/vi/FuPGuBT1x_E/mqdefault.jpg" alt="Lab 1 Demo Video Thumbnail" class="w-full h-full object-cover transform transition duration-300 group-hover:scale-105 opacity-90">
+                        <a href="https://youtu.be/FuPGuBT1x_E" target="_blank" class="absolute inset-0 flex items-center justify-center bg-slate-950/20 group-hover:bg-slate-950/40 transition">
+                            <i class="fa-solid fa-circle-play text-4xl text-white drop-shadow group-hover:scale-110 group-hover:text-red-600 transition"></i>
+                        </a>
+                    </div>
+                    <div class="p-5 flex-grow space-y-4">
+                        <p class="text-xs text-slate-600 leading-relaxed">Exploration of composable layout primitives including rows, columns, alignment contexts, and declarative drawing properties within Android Studio.</p>
+                        <div class="text-xs text-slate-500 space-y-1 bg-slate-50 p-3 rounded-lg">
+                            <strong>Reflection:</strong> Shifting away from manual XML layout inflation files into native Kotlin-declared Composable scopes was a massive mindset adjustment. Learning component isolation early built strong UI structures.
+                        </div>
+                    </div>
+                    <div class="p-4 bg-slate-50 border-t border-slate-100 flex space-x-2 text-center text-xs font-medium mt-auto">
+                        <a href="https://drive.google.com/drive/folders/14_vMdp2XLHwBB5-Yn0SWUjQyTrwaZ7rK?usp=sharing" target="_blank" class="flex-1 bg-white border border-slate-200 text-slate-700 py-2 rounded hover:bg-slate-100 transition"><i class="fa-regular fa-image mr-1 text-indigo-500"></i> Screenshot</a>
+                        <a href="https://youtu.be/FuPGuBT1x_E" target="_blank" class="flex-1 bg-indigo-600 text-white py-2 rounded hover:bg-indigo-700 transition"><i class="fa-brands fa-youtube mr-1"></i> Demo Video</a>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden flex flex-col">
+                    <div class="bg-indigo-50 p-4 border-b border-slate-100 flex items-center justify-between">
+                        <span class="text-xs font-bold text-indigo-700 bg-indigo-100 px-2 py-1 rounded">LAB 2</span>
+                        <h3 class="font-bold text-slate-800 text-sm">State & User Interaction</h3>
+                    </div>
+                    <div class="relative group aspect-video bg-slate-900 overflow-hidden border-b border-slate-100">
+                        <img src="https://img.youtube.com/vi/YbV_ZogkeV0/mqdefault.jpg" alt="Lab 2 Demo Video Thumbnail" class="w-full h-full object-cover transform transition duration-300 group-hover:scale-105 opacity-90">
+                        <a href="https://youtu.be/YbV_ZogkeV0" target="_blank" class="absolute inset-0 flex items-center justify-center bg-slate-950/20 group-hover:bg-slate-950/40 transition">
+                            <i class="fa-solid fa-circle-play text-4xl text-white drop-shadow group-hover:scale-110 group-hover:text-red-600 transition"></i>
+                        </a>
+                    </div>
+                    <div class="p-5 flex-grow space-y-4">
+                        <p class="text-xs text-slate-600 leading-relaxed">Managing client manipulation variables across user mutation scopes using memory wrappers like `remember`, `mutableStateOf`, and simple logic loops.</p>
+                        <div class="text-xs text-slate-500 space-y-1 bg-slate-50 p-3 rounded-lg">
+                            <strong>Reflection:</strong> Understood how runtime events trigger screen recompositions. Capturing local state variables effectively keeps the interface responsive to inputs like typing or ticking checkboxes.
+                        </div>
+                    </div>
+                    <div class="p-4 bg-slate-50 border-t border-slate-100 flex space-x-2 text-center text-xs font-medium mt-auto">
+                        <a href="https://drive.google.com/drive/folders/1_Hn3RPKXWz4SgiblwtwAWDNHNJcQNPGc?usp=sharing" target="_blank" class="flex-1 bg-white border border-slate-200 text-slate-700 py-2 rounded hover:bg-slate-100 transition"><i class="fa-regular fa-image mr-1 text-indigo-500"></i> Screenshot</a>
+                        <a href="https://youtu.be/YbV_ZogkeV0" target="_blank" class="flex-1 bg-indigo-600 text-white py-2 rounded hover:bg-indigo-700 transition"><i class="fa-brands fa-youtube mr-1"></i> Demo Video</a>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden flex flex-col">
+                    <div class="bg-indigo-50 p-4 border-b border-slate-100 flex items-center justify-between">
+                        <span class="text-xs font-bold text-indigo-700 bg-indigo-100 px-2 py-1 rounded">LAB 3</span>
+                        <h3 class="font-bold text-slate-800 text-sm">Material Design UI</h3>
+                    </div>
+                    <div class="relative group aspect-video bg-slate-900 overflow-hidden border-b border-slate-100">
+                        <img src="https://img.youtube.com/vi/V9CfaDVokc0/mqdefault.jpg" alt="Lab 3 Demo Video Thumbnail" class="w-full h-full object-cover transform transition duration-300 group-hover:scale-105 opacity-90">
+                        <a href="https://youtu.be/V9CfaDVokc0" target="_blank" class="absolute inset-0 flex items-center justify-center bg-slate-950/20 group-hover:bg-slate-950/40 transition">
+                            <i class="fa-solid fa-circle-play text-4xl text-white drop-shadow group-hover:scale-110 group-hover:text-red-600 transition"></i>
+                        </a>
+                    </div>
+                    <div class="p-5 flex-grow space-y-4">
+                        <p class="text-xs text-slate-600 leading-relaxed">Implementing cohesive product typography profiles, color containers, structural scaffolding rules, and standard modern card components.</p>
+                        <div class="text-xs text-slate-500 space-y-1 bg-slate-50 p-3 rounded-lg">
+                            <strong>Reflection:</strong> Learned to use elevated material tokens like `CardDefaults`, specialized shapes, and standard icons to give our layout a high-fidelity feel right out of the box.
+                        </div>
+                    </div>
+                    <div class="p-4 bg-slate-50 border-t border-slate-100 flex space-x-2 text-center text-xs font-medium mt-auto">
+                        <a href="https://drive.google.com/drive/folders/1x2nRwGXq9z_QmpYVaKbf4MS9X6OXDwQJ?usp=sharing" target="_blank" class="flex-1 bg-white border border-slate-200 text-slate-700 py-2 rounded hover:bg-slate-100 transition"><i class="fa-regular fa-image mr-1 text-indigo-500"></i> Screenshot</a>
+                        <a href="https://youtu.be/V9CfaDVokc0" target="_blank" class="flex-1 bg-indigo-600 text-white py-2 rounded hover:bg-indigo-700 transition"><i class="fa-brands fa-youtube mr-1"></i> Demo Video</a>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden flex flex-col">
+                    <div class="bg-indigo-50 p-4 border-b border-slate-100 flex items-center justify-between">
+                        <span class="text-xs font-bold text-indigo-700 bg-indigo-100 px-2 py-1 rounded">LAB 4</span>
+                        <h3 class="font-bold text-slate-800 text-sm">Compose Architecture</h3>
+                    </div>
+                    <div class="relative group aspect-video bg-slate-900 overflow-hidden border-b border-slate-100">
+                        <img src="https://img.youtube.com/vi/RnHK-uuLuCE/mqdefault.jpg" alt="Lab 4 Demo Video Thumbnail" class="w-full h-full object-cover transform transition duration-300 group-hover:scale-105 opacity-90">
+                        <a href="https://youtu.be/RnHK-uuLuCE" target="_blank" class="absolute inset-0 flex items-center justify-center bg-slate-950/20 group-hover:bg-slate-950/40 transition">
+                            <i class="fa-solid fa-circle-play text-4xl text-white drop-shadow group-hover:scale-110 group-hover:text-red-600 transition"></i>
+                        </a>
+                    </div>
+                    <div class="p-5 flex-grow space-y-4">
+                        <p class="text-xs text-slate-600 leading-relaxed">Implementing multi-screen decoupled layout tracking architectures using Jetpack Navigation hosts, explicit route scopes, and type-safe graph hooks.</p>
+                        <div class="text-xs text-slate-500 space-y-1 bg-slate-50 p-3 rounded-lg">
+                            <strong>Reflection:</strong> Extracting business data hooks away from screen classes became vital. Keeping screens thin and letting view models manage state avoids state-leak anomalies entirely.
+                        </div>
+                    </div>
+                    <div class="p-4 bg-slate-50 border-t border-slate-100 flex space-x-2 text-center text-xs font-medium mt-auto">
+                        <a href="https://drive.google.com/drive/folders/1PqpUiDTDYaLdCGqDWs4iXS047_t3fEvB?usp=sharing" target="_blank" class="flex-1 bg-white border border-slate-200 text-slate-700 py-2 rounded hover:bg-slate-100 transition"><i class="fa-regular fa-image mr-1 text-indigo-500"></i> Screenshot</a>
+                        <a href="https://youtu.be/RnHK-uuLuCE" target="_blank" class="flex-1 bg-indigo-600 text-white py-2 rounded hover:bg-indigo-700 transition"><i class="fa-brands fa-youtube mr-1"></i> Demo Video</a>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden flex flex-col">
+                    <div class="bg-indigo-50 p-4 border-b border-slate-100 flex items-center justify-between">
+                        <span class="text-xs font-bold text-indigo-700 bg-indigo-100 px-2 py-1 rounded">LAB 5</span>
+                        <h3 class="font-bold text-slate-800 text-sm">Room Local Persistence</h3>
+                    </div>
+                    <div class="relative group aspect-video bg-slate-900 overflow-hidden border-b border-slate-100">
+                        <img src="https://img.youtube.com/vi/mM3f6fn-oLg/mqdefault.jpg" alt="Lab 5 Demo Video Thumbnail" class="w-full h-full object-cover transform transition duration-300 group-hover:scale-105 opacity-90">
+                        <a href="https://youtu.be/mM3f6fn-oLg" target="_blank" class="absolute inset-0 flex items-center justify-center bg-slate-950/20 group-hover:bg-slate-950/40 transition">
+                            <i class="fa-solid fa-circle-play text-4xl text-white drop-shadow group-hover:scale-110 group-hover:text-red-600 transition"></i>
+                        </a>
+                    </div>
+                    <div class="p-5 flex-grow space-y-4">
+                        <p class="text-xs text-slate-600 leading-relaxed">Structuring offline-first device architectures using modern Room database layers, entities, DAOs, and asynchronous Kotlin Flow observers.</p>
+                        <div class="text-xs text-slate-500 space-y-1 bg-slate-50 p-3 rounded-lg">
+                            <strong>Reflection:</strong> Wiring background query streams directly into UI state flows was an eye-opener. It ensures user data changes reflect instantly on screen.
+                        </div>
+                    </div>
+                    <div class="p-4 bg-slate-50 border-t border-slate-100 flex space-x-2 text-center text-xs font-medium mt-auto">
+                        <a href="https://drive.google.com/drive/folders/1jUnC7W8WhIi_ySiCQ-Y5dD-TpWpLVVE_?usp=sharing" target="_blank" class="flex-1 bg-white border border-slate-200 text-slate-700 py-2 rounded hover:bg-slate-100 transition"><i class="fa-regular fa-image mr-1 text-indigo-500"></i> Screenshot</a>
+                        <a href="https://youtu.be/mM3f6fn-oLg" target="_blank" class="flex-1 bg-indigo-600 text-white py-2 rounded hover:bg-indigo-700 transition"><i class="fa-brands fa-youtube mr-1"></i> Demo Video</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="scroll-mt-20 space-y-12">
+            <div class="border-b border-slate-200 pb-5">
+                <h2 class="text-3xl font-extrabold text-slate-900 tracking-tight">3. Project Milestones</h2>
+                <p class="text-slate-500 text-sm mt-1">Full-scale application deployments scaling from baseline frameworks to hardware tracking suites.</p>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden grid grid-cols-1 lg:grid-cols-12">
+                <div class="p-6 lg:p-8 lg:col-span-7 space-y-4">
+                    <div class="flex items-center space-x-2">
+                        <span class="bg-indigo-600 text-white text-xs font-bold px-2.5 py-1 rounded uppercase">Project 1</span>
+                        <h3 class="text-xl font-bold text-slate-900">SpendSmart Core Framework</h3>
+                    </div>
+                    
+                    <div class="space-y-2 text-xs text-slate-600">
+                        <p><strong>Problem Statement:</strong> Fragmented income reporting and lack of budgeting literacy prevent low-income households from breaking the cycle of financial instability, heightening structural poverty risks.</p>
+                        <p><strong>Implemented Features:</strong> Built core financial ledger tracking components with custom categorical tags, real-time remaining financial balance computation models, and stateful multi-screen asset distribution fields.</p>
+                        <p><strong>Lessons Learned:</strong> Managing transaction flows dynamically highlighted the value of atomic updates within StateFlow scopes to protect low-income users from deceptive data anomalies.</p>
+                    </div>
+
+                    <div class="flex flex-wrap gap-2 pt-2">
+                        <a href="https://github.com/Harish-Raga/A221061_Harish_Ragavendran_MrNelson_Project1.git" target="_blank" class="inline-flex items-center bg-slate-900 text-white px-3 py-1.5 rounded-md text-xs font-medium hover:bg-slate-800 transition"><i class="fa-brands fa-github mr-1.5"></i> Repository</a>
+                        <a href="https://drive.google.com/drive/folders/1uxRw2D4P0JahYRhJcrLKV9qXrrGcfx1F?usp=sharing" target="_blank" class="inline-flex items-center bg-white border border-slate-200 text-slate-700 px-3 py-1.5 rounded-md text-xs font-medium hover:bg-slate-100 transition"><i class="fa-regular fa-image mr-1.5 text-indigo-500"></i> Screenshot</a>
+                        <a href="https://youtu.be/2QRkKOQVHzU" target="_blank" class="inline-flex items-center bg-red-600 text-white px-3 py-1.5 rounded-md text-xs font-medium hover:bg-red-700 transition"><i class="fa-brands fa-youtube mr-1.5"></i> Video Presentation (VSR)</a>
+                    </div>
+                </div>
+                <div class="bg-slate-100 lg:col-span-5 flex items-center justify-center p-4 border-t lg:border-t-0 lg:border-l border-slate-200">
+                    <a href="https://youtu.be/2QRkKOQVHzU" target="_blank" class="group relative block w-full overflow-hidden rounded-xl shadow-md transition hover:shadow-lg">
+                        <img src="https://img.youtube.com/vi/2QRkKOQVHzU/hqdefault.jpg" alt="Project 1 Framework Video Thumbnail" class="w-full h-auto object-cover transform transition duration-300 group-hover:scale-105">
+                        <div class="absolute inset-0 bg-slate-950/20 flex items-center justify-center group-hover:bg-slate-950/40 transition">
+                            <i class="fa-solid fa-circle-play text-4xl text-white/90 drop-shadow transition group-hover:scale-110 group-hover:text-red-600"></i>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden grid grid-cols-1 lg:grid-cols-12">
+                <div class="p-6 lg:p-8 lg:col-span-7 space-y-4">
+                    <div class="flex items-center space-x-2">
+                        <span class="bg-emerald-600 text-white text-xs font-bold px-2.5 py-1 rounded uppercase">Project 2</span>
+                        <h3 class="text-xl font-bold text-slate-900">SpendSmart Advanced Subvention Suite</h3>
+                    </div>
+                    
+                    <div class="space-y-2 text-xs text-slate-600">
+                        <p><strong>Problem Statement:</strong> Low-income groups face information friction when seeking localized social safety nets and government-subsidized grocery deals, leaving their limited capital unoptimized.</p>
+                        <p><strong>Implemented Features:</strong> Integrated FusedLocationProviderClient hardware components for geolocation coordination, set up Retrofit asynchronous networks to retrieve subvention options from a web host, mapped properties safely with GSON metadata annotations, and preserved favorited localized entities into an offline Room local database framework.</p>
+                        <p><strong>Lessons Learned:</strong> Overcame parsing errors by aligning API schema variants using explicit serialization fields. Learned to balance system data access constraints with efficient hardware location query lifecycles.</p>
+                    </div>
+
+                    <div class="flex flex-wrap gap-2 pt-2">
+                        <a href="https://github.com/Harish-Raga/A221061_Harish_Ragavendran_MrNelson_Project2.git" target="_blank" class="inline-flex items-center bg-slate-900 text-white px-3 py-1.5 rounded-md text-xs font-medium hover:bg-slate-800 transition"><i class="fa-brands fa-github mr-1.5"></i> Repository</a>
+                        <a href="https://drive.google.com/drive/folders/11pavZvCnApShyCFsDt8ElK3xPiiG9fgh?usp=sharing" target="_blank" class="inline-flex items-center bg-white border border-slate-200 text-slate-700 px-3 py-1.5 rounded-md text-xs font-medium hover:bg-slate-100 transition"><i class="fa-regular fa-image mr-1.5 text-indigo-500"></i> Screenshot</a>
+                        <a href="https://www.youtube.com/watch?v=IotLXq8otRk" target="_blank" class="inline-flex items-center bg-red-600 text-white px-3 py-1.5 rounded-md text-xs font-medium hover:bg-red-700 transition"><i class="fa-brands fa-youtube mr-1.5"></i> Project 2 VSR Link</a>
+                    </div>
+                </div>
+                <div class="bg-slate-100 lg:col-span-5 flex items-center justify-center p-4 border-t lg:border-t-0 lg:border-l border-slate-200">
+                    <a href="https://www.youtube.com/watch?v=IotLXq8otRk" target="_blank" class="group relative block w-full overflow-hidden rounded-xl shadow-md transition hover:shadow-lg">
+                        <img src="https://img.youtube.com/vi/IotLXq8otRk/hqdefault.jpg" alt="Project 2 Subvention Video Thumbnail" class="w-full h-auto object-cover transform transition duration-300 group-hover:scale-105">
+                        <div class="absolute inset-0 bg-slate-950/20 flex items-center justify-center group-hover:bg-slate-950/40 transition">
+                            <i class="fa-solid fa-circle-play text-4xl text-white/90 drop-shadow transition group-hover:scale-110 group-hover:text-red-600"></i>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="reflection" class="scroll-mt-20">
+            <div class="border-b border-slate-200 pb-5 mb-8">
+                <h2 class="text-3xl font-extrabold text-slate-900 tracking-tight">4. Reflection & Learning Journey</h2>
+                <p class="text-slate-500 text-sm mt-1">Personal growth analysis and socio-economic impact documentation over the semester.</p>
+            </div>
+
+            <div class="bg-white rounded-2xl border border-slate-200 p-6 md:p-8 space-y-6 text-sm text-slate-700 leading-relaxed shadow-sm">
+                <p>
+                    Progressing from fundamental layout structures in Lab 1 to advanced asynchronous pipelines in Project 2 has reshaped my perspective on engineering impact. Mobile apps are more than visual layouts; they serve as critical, lightweight resource optimization pipelines for users facing acute socioeconomic strains.
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 bg-slate-50 p-5 rounded-xl border border-slate-100">
+                    <div>
+                        <h4 class="font-bold text-slate-900 text-xs uppercase tracking-wider mb-2 text-indigo-700"><i class="fa-solid fa-triangle-exclamation mr-1.5"></i>Core Technical Obstacles</h4>
+                        <p class="text-xs text-slate-600">
+                            The primary bottleneck involved managing network parsing anomalies when converting array payloads via Retrofit into the presentation UI layer. This was resolved by designing clean decoupling wrappers in the ViewModel data repository layer to protect state continuity.
+                        </p>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-slate-900 text-xs uppercase tracking-wider mb-2 text-emerald-700"><i class="fa-solid fa-seedling mr-1.5"></i>Real-World SDG Target Value</h4>
+                        <p class="text-xs text-slate-600">
+                            By decreasing discovery friction for government subventions and localized fair-price options, the app advances SDG 1 objectives. It helps vulnerable communities maximize the utility of limited economic resources and mitigate daily financial pressures.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="scroll-mt-20">
+            <div class="border-b border-slate-200 pb-5 mb-8">
+                <h2 class="text-3xl font-extrabold text-slate-900 tracking-tight">5. Confident Skills & Tech Stack</h2>
+                <p class="text-slate-500 text-sm mt-1">Tools and frameworks mastered throughout the development cycle.</p>
+            </div>
+
+            <div class="flex flex-wrap gap-3">
+                <span class="bg-indigo-100 border border-indigo-200 text-indigo-800 font-medium px-3.5 py-1.5 rounded-full text-xs shadow-sm"><i class="fa-solid fa-code mr-1.5"></i>Kotlin Native Development</span>
+                <span class="bg-purple-100 border border-purple-200 text-purple-800 font-medium px-3.5 py-1.5 rounded-full text-xs shadow-sm"><i class="fa-solid fa-cubes mr-1.5"></i>Jetpack Compose (Declarative UI)</span>
+                <span class="bg-emerald-100 border border-emerald-200 text-emerald-800 font-medium px-3.5 py-1.5 rounded-full text-xs shadow-sm"><i class="fa-solid fa-database mr-1.5"></i>Room Local Cache DB (SQLite ORM)</span>
+                <span class="bg-blue-100 border border-blue-200 text-blue-800 font-medium px-3.5 py-1.5 rounded-full text-xs shadow-sm"><i class="fa-solid fa-cloud-arrow-down mr-1.5"></i>Retrofit REST Client & GSON Mapping</span>
+                <span class="bg-amber-100 border border-amber-200 text-amber-800 font-medium px-3.5 py-1.5 rounded-full text-xs shadow-sm"><i class="fa-solid fa-location-crosshairs mr-1.5"></i>Google FusedLocation Satellite Hardware</span>
+                <span class="bg-slate-100 border border-slate-200 text-slate-800 font-medium px-3.5 py-1.5 rounded-full text-xs shadow-sm"><i class="fa-brands fa-git-alt mr-1.5"></i>Git Source Control Management</span>
+            </div>
+        </section>
+
+        <section class="bg-slate-900 text-slate-400 p-8 rounded-2xl space-y-6 text-xs border border-slate-800">
+            <div>
+                <h3 class="text-white font-bold text-sm mb-3">6. Resources, Endpoints & References Acknowledgement</h3>
+                <ul class="space-y-2 list-inside list-disc">
+                    <li><strong class="text-slate-200">REST Mock Server Infrastructure:</strong> Beeceptor Routing & Deployment Modules (`https://mpec12286115c569f79b.free.beeceptor.com/`)</li>
+                    <li><strong class="text-slate-200">Alternative Public Storage Silos:</strong> JSONSilo API Delivery Pipelines</li>
+                    <li><strong class="text-slate-200">External Libraries & Plugins:</strong> Square Retrofit Engine, Google Play Services Location SDK, Jetpack Navigation Suite Core, Android Room compiler components.</li>
+                    <li><strong class="text-slate-200">Generative AI Assistance Acknowledgement:</strong> Used AI companion interfaces to debug state collection mismatches, configure custom GSON mapping adapters, and optimize responsive UI layouts.</li>
+                </ul>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-slate-950 text-slate-600 text-center py-6 text-xs border-t border-slate-900">
+        &copy; 2026 Harish Ragavendran (Matric No: A221061). Submitted for Project 2 evaluation under instructor Mr. Nelson.
+    </footer>
+
+</body>
+</html>
